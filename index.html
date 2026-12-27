@@ -1,420 +1,437 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html dir="ltr" xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml" lang="fr-FR"><head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
- 
- 
- <meta name="author" content="JF Chassagneux">
- <meta http-equiv="content-Language" content="en">
-
- <title> Jean-Francois Chassagneux</title>
- <meta name="description" content="mettre description">
- <meta name="keywords" content="mettre, mot-clés">
-
-<link rel="stylesheet" type="text/css" href="index_files/index.html" media="all">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jean-François Chassagneux · Applied Mathematics</title>
+  <meta name="author" content="Jean-François Chassagneux">
+  <meta name="description" content="Research, publications and teaching of Jean-François Chassagneux, Professor of Applied Mathematics at ENSAE Paris, CREST, Institut Polytechnique de Paris.">
+  <style>
+    :root {
+      --ink: #172f46;
+      --accent: #006961;
+      --rule: #d7dedb;
+      background: #fcfbf7;
+      color: #384b59;
+      font: 106.25%/1.6 system-ui, sans-serif;
+      border-top: 5px solid var(--accent);
+      scroll-padding-top: 1.5rem;
+    }
+    body { max-width: 54rem; margin: auto; padding: 0 clamp(1rem, 5vw, 3rem); overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+    a:hover { color: var(--ink); text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #ba621b; outline-offset: 3px; }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; color: var(--ink); line-height: 1.15; margin: 0; }
+    header { padding-top: 3.5rem; }
+    h1 { font-size: clamp(2rem, 5vw, 2.85rem); letter-spacing: -.035em; }
+    h1 a { color: inherit; text-decoration: none; }
+    header p { margin: .65rem 0 1.7rem; font-size: .94rem; }
+    header strong { display: block; font-weight: 550; color: var(--ink); font-size: 1.12rem; }
+    nav, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.6rem; font-size: .92rem; font-weight: 600; }
+    nav { border-block: 1px solid var(--rule); padding: .3rem 0; }
+    nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+    nav a:last-child { margin-left: auto; }
+    section { padding: 2rem 0; border-bottom: 1px solid var(--rule); }
+    h2 { font-size: 1.9rem; letter-spacing: -.025em; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 .4rem; }
+    section p { margin: .65rem 0 0; max-width: 76ch; }
+    section strong { color: var(--ink); font-weight: 600; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { padding: .9rem 0; font-size: .94rem; }
+    li + li { border-top: 1px solid var(--rule); }
+    .works li { display: grid; grid-template-columns: 4rem 1fr; }
+    time { color: var(--accent); font-variant-numeric: tabular-nums; font-size: .9rem; padding-top: .12rem; }
+    .title { display: block; color: var(--ink); font: bold 1.1rem/1.35 Georgia, serif; margin-bottom: .2rem; }
+    .title a { color: inherit; text-decoration-color: #9ebdb9; }
+    .title a:hover { color: var(--accent); text-decoration-color: currentColor; }
+    footer { padding: 1.2rem 0 2rem; justify-content: space-between; }
+    @media (max-width: 48rem) {
+      header { padding-top: 2rem; }
+      nav { column-gap: 1rem; }
+      nav a:last-child { margin-left: 0; }
+    }
+    @media (max-width: 36rem) {
+      .works li { display: block; }
+      time { display: block; margin-bottom: .25rem; }
+      section { padding: 1.5rem 0; }
+      h2 { font-size: 1.65rem; }
+      nav { display: grid; grid-template-columns: auto auto; }
+    }
+  </style>
 </head>
-<body>
- <div id="page">
-  <div id="header">
- <!--<div id="logo">
-   <img width=87 height=95
-id="_x0000_i1025" src=crest.gif alt="crest.gif (1035 bytes)">
-    </div> -->
-   <div id="t-site">
-    <br>
-    <h1><a indepth="true" href="https://crest.science/user/jean-fran%C3%A7ois-chassagneux/">Jean-François Chassagneux</a>  <small></small> </h1>
-  </div>
-
-   <div id="st-site">
-    <br>
-    <b>Professor of Applied Mathematics</b> — <a indepth="true" href="https://www.ensae.fr/">ENSAE</a>, <a indepth="true" href="https://crest.science/">CREST</a> and  <a indepth="true" href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>.
-  <br>
-   </div>
-   <hr class="clear">
-
-   <ul id="navone">
-    <li><a indepth="true" href="https://chssgnx.github.io">Home</a></li>
-
-    <!-- <li><a href="anrliquirisk.htm">ANR Liquirisk</a></li> -->
-
-    <li><a indepth="true" href="https://www.ensae.fr/faculty/574-jean-francois-chassagneux">Teaching</a></li>
-
-   </ul>
-  </div>
-
-
-
-  <div id="content">
-   <h1>Home</h1>
-
-<br>
- <!--
-     <h2 id="statut">News</h2>
-   
-<ul>
-<li> <font color="red"> Coming soon: </font>  Workshop ANR project Mean Field Games, 17 and 18 December, Université Paris Diderot.</li>
-</ul>
-<br>
--->
-
-<h2 id="resint"> 
-Research Interests
-</h2>
-
- <!--  <h2 id="statut">Research Interests</h2> -->
-   
-   <p> <strong> Applied Probability, Financial Mathematics, Numerical analysis. </strong> </p>
-
-   <p>
-Probabilistic numerical methods for non-linear PDEs, Stochastic 
-Analysis,  Backward Stochastic Differential Equation (BSDE), Large 
-Population Stochastic Control,
-Non linear pricing methods, Market with imperfections.
-</p>
-
-<br>
-
-
-
-<h2 id="pub"> 
-Publications
-</h2>
-
-  
-   <h3 id="books">Books</h3>
-
-   <ul>
-    <li>  <a href="http://www.springer.com/-/5/AVY8atkZeTu33jDFdbY7">Fundamentals and Advanced Techniques in Derivatives Hedging</a> with B. Bouchard, Springer, Universitext, 2016. (<a indepth="true" href="http://www.economica.fr/livre-valorisation-des-produits-derives,fr,4,9782717866742.cfm">first french edition</a>: Economica, 2014)</li>
-    
-     <li>  <a href="http://www.springer.com/gb/book/9783319631141">A Forward-Backward SDEs Approach to Pricing in Carbon Markets</a> with H. Chotai and M. Muuls, SpringerBriefs in Mathematics of Planet Earth, 2017. </li>
-
-     <li> <a href="https://bookstore.ams.org/view?ProductCode=MEMO/280/1379">A probabilistic approach to classical solutions of the master equation for large population equilibria</a> with D. Crisan and F. Delarue, Memoirs of the AMS, 2022. (<a href="https://arxiv.org/abs/1411.3009">preprint</a>)  </li>
- 
-   </ul>
-<!--
-   <h3 id="lect_notes">Lecture notes</h3>
-
-   <ul>
-    <li>  <a href="https://dl.dropbox.com/u/1822955/notesCREMMA.pdf">An introduction to the numerical approximation of BSDEs</a> Second school of CREMMA, March 2012. </li>
---!>
-   </ul>
-<!--
-   <h2 id="preprints">Preprints</h2>
-      
-      <p>'<a href="http://dl.dropbox.com/u/1822955/C12.pdf" target="_blank">Linear multi-step schemes for BSDEs</a>' (2012), preliminary version.</p>
-      <p>'<a href="http://dl.dropbox.com/u/1822955/CEK12.pdf" target="_blank">Exact replication under Delta constraints</a>' (2012), with R. Elie and I. Kharroubi, submitted.</p>
-    <p>'<a href="http://dl.dropbox.com/u/1822955/CC12.pdf" target="_blank">Runge-Kutta schemes for BSDEs</a>' (2012), with D. Crisan (ICL), submitted.</p>
-<p>'<a href="http://dl.dropbox.com/u/1822955/CC10.pdf" target="_blank">Doubly reflected BSDEs with call protection and their approximation</a>' (2011), with S. Crépey, submited.</p>
--->
-
-   <h3 id="art">Articles</h3>
-    <ul>
-     <li> Preprints </li>
-
-          <p>     
-      <em> Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration </em>
-         with  S. Crépey, G. Loeper and J. Ruelland
-      <a href="https://arxiv.org/abs/2611.17902">arXiv:2611.17902</a>.
-      </p> 
-
-     <p>     
-      <em> Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations </em>
-         with  S. Crépey, G. Loeper and J. Ruelland
-      <a href="https://arxiv.org/abs/2610.35476">arXiv:2610.35476</a>.
-      </p> 
-
-     <p>     
-      <em> A posteriori error bounds for the Uncertain Volatility Model </em>
-         with  L. Abbas-Turki, J.-P. Lemor, G. Loeper and S. Sananes
-      <a href="https://arxiv.org/abs/2610.06495">arXiv:2610.06495</a>.
-      </p> 
-
-     <p>     
-      <em> Neural feedback approximation for stochastic control with degenerate diffusions: error estimates and numerical analysis </em>
-         with  O. Bokanowski, M. Scaratti and X. Warin
-      <a href="https://arxiv.org/abs/2607.10254">arXiv:2607.10254</a>.
-      </p> 
-
-     <p>     
-      <em> Numerical Approximation for Path-Dependent McKean-Vlasov Control with Non-Asymptotic Error Estimates </em>
-         with  O. Bokanowski, X. Li and C. Reisinger
-      <a href="https://arxiv.org/abs/2606.27181">arXiv:2606.27181</a>.
-      </p> 
-
-      <p>     
-      <em> Stochastic Policy Gradient Methods in the Uncertain Volatility Model </em>
-         with  L. Abbas-Turki, J.-P. Lemor, G. Loeper and S. Sananes
-      <a href="https://arxiv.org/abs/2605.06670">arXiv:2605.06670</a>.
-      </p> 
-
-     <p>     
-      <em> Martingales On A Euclidean Manifold With A Boundary And Reflected BSDES In Non-Convex Domains </em>
-         with  M. Arnaudon, S. Nadtochiy and A. Richou
-      <a href="https://arxiv.org/abs/2512.13200">arXiv:2512.13200</a>.
-      </p> 
-
-     
-
-      <p>     
-      <em> A note on the W2-convergence rate of the empirical measure of an ergodic Rd-valued diffusion </em>
-         with G.  Pagès
-      <a href="https://arxiv.org/abs/2502.07704">arXiv:2502.07704</a>.
-      </p> 
-
-     <p>     
-      <em> Computing the invariant distribution of McKean-Vlasov SDEs by ergodic simulation </em>
-         with G.  Pagès
-      <a href="https://arxiv.org/abs/2406.13370">arXiv:2406.13370</a>.
-      </p> 
-     
-     <p>     
-      <em> An optimal transport approach for the multiple quantile hedging problem </em>
-         with C.  Bénézet and
-       M. Yang,
-      <a href="https://arxiv.org/abs/2308.01121">arXiv:2308.01121</a>.
-      </p>    
-
-   <p>     
-      <em> Deep Runge-Kutta schemes for BSDEs </em>
-      with 
-    J. Chen and N. Frikha,
-   <a href="https://arxiv.org/abs/2212.14372">arXiv:2212.14372</a>.
-   </p>  
-
-
-
-    
-     
-
-     
-    <li>Accepted papers</li>
-
-        <p>      
-       <a href="https://onlinelibrary.wiley.com/doi/10.1111/mafi.70053"> Impact Investing With Shareholder Engagement </a> (2026)
-      with 
-    R. Dumitrescu and O. D. Zerbib, <i>Mathematical Finance</i>, 36(4), 700-715.
-    (<a href="https://ssrn.com/abstract=5237349">preprint</a>)
-   </p> 
-
-    <p>      
-       <a href="https://www.esaim-m2an.org/articles/m2an/abs/2025/03/m2an230068/m2an230068.html"> Convergence of particles and tree based scheme for singular FBSDEs </a> (2025)
-      with 
-    M. Yang, <i>ESAIM: Mathematical Modelling and Numerical Analysis</i>, 59(3).
-    (<a href="https://arxiv.org/abs/2212.11917">preprint</a>)
-   </p> 
-
-   <p>      
-       <a href="https://epubs.siam.org/doi/abs/10.1137/24M1655718"> Propagation of carbon tax in credit portfolio through macroeconomic factors </a> (2025)
-      with G. Bouveret, S. Ibbou, A. Jacquier and L. Sopgoui, <i>SIFIN</i>, 16(2).
-    (<a href="https://arxiv.org/abs/2307.12695">preprint</a>)
-   </p> 
-
-    <p>     
-      <a href="https://www.sciencedirect.com/science/article/pii/S0021999122005216"> Numerical approximation of singular Forward-Backward SDEs </a> (2022)
-      with 
-    M. Yang, <i>Journal of Computational Physics</i>, 468.
-   (<a href="https://arxiv.org/abs/2106.15496">preprint</a>)
-   </p> 
-        
-         <p>     
-      <a href="https://academic.oup.com/imajna/advance-article-abstract/doi/10.1093/imanum/drac066/6795270?redirectedFrom=fulltext"> A learning scheme by sparse grids and Picard approximations for semilinear parabolic PDEs </a> (2022)
-      with 
-    J. Chen, N. Frikha and C. Zhou,
-    <i>IMA Journal of Numerical Analysis</i>.
-   (<a href="https://arxiv.org/abs/2102.12051">preprint</a>)
-   </p>  
-    
-          <p>     
-   <a href="https://link.springer.com/article/10.1007/s00440-022-01125-0"> Reflected BSDEs in non-convex domains </a> (2022)
-   with 
-S. Nadtochiy and A. Richou, <i> Probability Theory and Related Fields</i>,183, pages 1237–1284.
-(<a href="https://arxiv.org/abs/2102.06579">preprint</a>)
-</p>   
-
-          <p>     
-   <a href="https://pubsonline.informs.org/doi/10.1287/moor.2022.1269">  Modelling multi-period carbon markets using singular forward backward SDEs </a> (2022)
-   with 
-H. Chotai and D. Crisan,
-<i> Mathematics of Operations Research</i>
-(<a href="https://arxiv.org/abs/2008.09044">preprint</a>).
-</p>   
-    
-      <p>     
-   <a href="https://projecteuclid.org/journals/annals-of-applied-probability/volume-32/issue-3/Weak-quantitative-propagation-of-chaos-via-differential-calculus-on-the/10.1214/21-AAP1725.full">  Weak quantitative propagation of chaos via differential calculus on the space of measures </a> (2022)
-   with 
-L. Szpruch and A. Tse,
- <i>Annals of Applied Probability</i>, 32(3), 1929-1969. (<a href="https://arxiv.org/abs/1901.02556">preprint</a>).
-</p>
-  
-
- 
-     <p>     
-<a href="https://www.sciencedirect.com/science/article/pii/S0304414921001794"> Switching problems with controlled randomisation and associated obliquely reflected BSDEs </a> (2022)
-   with 
-C. Bénézet and A. Richou,
- <i> Stochastic Processes and their Applications</i>,
-144, 23-71. 
-(<a href="https://arxiv.org/abs/2001.11308">preprint</a>).
-</p>
-         
-
-
-         <p>     
-  <a href="https://epubs.siam.org/doi/abs/10.1137/19M1267477">A numerical scheme for the quantile hedging problem </a> (2021)
-   with 
-C. Bénézet and C. Reisinger, 
- <i> SIAM Journal on Financial Mathematics </i>12(1), 110-157. (<a href="https://arxiv.org/abs/1902.11228">preprint</a>)</p>   
-
-
- <p> <a href="https://projecteuclid.org/journals/annales-de-linstitut-henri-poincare-probabilites-et-statistiques/volume-56/issue-4/Obliquely-reflected-backward-stochastic-differential-equations/10.1214/20-AIHP1061.short">Obliquely Reflected BSDEs</a> (2020) with A. Richou, 
- <i> Annales de l'Institut Henri Poincaré, Probabilités et Statistiques </i>, 56(4), 2868-2896. (<a href="https://arxiv.org/abs/1710.08989">preprint</a>)</p>   
-     
-  
- <p> <a href="https://www.ams.org/journals/mcom/0000-000-00/S0025-5718-2020-03522-4/">Cubature methods to solve BSDEs: Error expansion and complexity control</a>  (2020) with C. Garcia Trillos, <i> Mathematics of Computation</i>. (<a href="https://arxiv.org/abs/1702.00999">preprint</a>)</p>
-    
- <p><a href="https://www.sciencedirect.com/science/article/pii/S0304414918307154"> 
- Rate of convergence for the discrete-time approximation of reflected BSDEs arising in switching problems
- </a> (2019) with A. Richou,  
- <i> Stochastic Processes and their Applications</i>,
- 119(11), 4597-4637. (<a href="https://arxiv.org/abs/1602.00015">preprint</a>)
- </p>
- 
- 
-<p><a href="https://projecteuclid.org/euclid.aoap/1550566839"> 
-Numerical Method for FBSDEs of McKean-Vlasov Type</a> 
-(2019) with D. Crisan and F. Delarue,  
-<i> Annals of Applied Probability</i>, 29(3), 1640-1684. 
-(<a href="https://arxiv.org/abs/1703.02007">preprint</a>)</p>
-
- <p>
- <a href="https://www.esaim-proc.org/articles/proc/abs/2019/01/proc196510/proc196510.html">
- A sparse grid approach to balance sheet risk measurement</a> (2019)
-with 
-C. Bénézet, J. Bonnefoy, S. Deng, C. Garcia Trillos and L. Lenôtre,
-in <i>ESAIM: ProcS</i> 65, 236-265.
-(<a href="https://arxiv.org/abs/1811.08706">preprint</a>)
-</p>
-
-
-
- <p>
- <a href="">Numerical Probabilistic Approach to MFG</a> (2019)
-with A. Angiuli, C. Graves, H. Li,  F. Delarue and R. Carmona, 
-in <i>ESAIM: ProcS</i>, 65, 84-113.
-(<a href="https://arxiv.org/abs/1805.02406"> preprint </a>)
-</p>
-
-
-<p><a href="http://link.springer.com/article/10.1007/s00245-017-9413-5"> A comparison principle for PDEs arising in approximate hedging problems: application to Bermudan options</a> (2018), with G. Bouveret,  
-in <i> AMO</i>, 78, 469-491. (<a href="https://arxiv.org/abs/1512.09189">preprint</a>)</p>
-
-<p> <a href="http://epubs.siam.org/doi/abs/10.1137/15M1017788"> An explicit Euler scheme with strong rate of convergence for non-Lipschitz SDEs </a> (2016), with A. Jacquier and I. Mihaylov, <i>SIAM J. Finan. Math.</i>, 7(1), 993-1021. (<a href="https://arxiv.org/abs/1405.3561">preprint</a>)</p>
-    
-    <p> <a href="http://epubs.siam.org/doi/10.1137/15M1029461">A backward dual representation for the quantile hedging of Bermudan options</a> (2016), with B. Bouchard and G. Bouveret, <i>SIAM J. Finan. Math.</i>, 7(1), 215-235. (<a href="https://arxiv.org/abs/1409.8219">preprint</a>) </p>
-
-
-    <p><a href="http://arxiv.org/abs/1307.5741" target="_top">Numerical simulation of quadratic BSDEs</a> (2016), with A. Richou, <i>Ann. Appl. Probab.</i>, 26(1), 262-304.(<a href="https://arxiv.org/abs/1307.5741">preprint</a>) </p>
-    
-
-    <p><a href="http://epubs.siam.org/doi/10.1137/140977047">Numerical stability analysis of the Euler scheme for BSDEs</a> (2015), with A. Richou, <i>SIAM J. Numer. Anal.</i>, 53(2), 1172–1193.(<a href="https://arxiv.org/abs/1407.0887">preprint</a>) </p>
-
-     <p><a href="http://link.springer.com/article/10.1007/s00780-015-0260-4">When terminal facelift enforces Delta constraints</a> (2015), with R. Elie and I. Kharroubi, <i>Finance and Stochastics</i>, 19(2), 329-362.(<a href="https://arxiv.org/abs/1307.6020">preprint</a>) </p>
-
-     <p><a href="http://epubs.siam.org/doi/abs/10.1137/120902951">Linear multi-step schemes for BSDEs</a> (2014), <i>SIAM J. Numer. Anal.</i>, 52(6), 2815–2836.(<a href="https://dl.dropboxusercontent.com/u/1822955/c14sinum.pdf">preprint</a>) </p>
-
-     
-   <p><a href="https://arxiv.org/abs/1403.5394" target="_top">Runge-Kutta schemes for BSDEs</a> (2014), with D. Crisan,  <i>Ann. Appl. Probab.</i>, 24(2), 679-720.(<a href="https://arxiv.org/abs/1403.5394">preprint</a>) </p>
-    
-    <p><a href="http://www.lpma-paris.fr/pageperso/chassagneux/cc10.html">Doubly reflected BSDEs with call protection and their approximation</a> (2014), with S. Crépey, <i>ESAIM: Probability and Statistics</i>,18, 613-641.(<a href="https://dl.dropboxusercontent.com/u/1822955/cc10.pdf">preprint</a>) </p>
-  
-  <p> <a href="http://arxiv.org/abs/1210.1407">Discrete-time approximation of multidimensional BSDEs with oblique reflections</a> (2012), with R. Elie and I. Kharroubi, <em>Annals of Applied Probability</em>, 22(3), 971-1007.(<a href="https://arxiv.org/abs/1210.1407">preprint</a>)</p>
-
-<p> <a href="http://ecp.ejpecp.org/article/view/1614">A note on existence and uniqueness for solutions of multidimensional reflected BSDEs</a> (2011), with R. Elie and I. Kharroubi, <em>Electronic Communications in Probability</em>, 16, 120-128.(<a href="http://ecp.ejpecp.org/article/view/1614">preprint</a>)</p>
-
-<p> A discrete-time approximation for doubly reflected BSDE (2009) , <i>Advances in Applied Probability, </i>41(1), 101-130.
-   <!-- (<a href="http://dl.dropbox.com/u/1822955/C07.pdf">preprint</a>)  --> </p>
-
-<p><a href="https://projecteuclid.org/journals/electronic-journal-of-probability/volume-14/issue-none/Representation-of-continuous-linear-forms-on-the-set-of-ladlag/10.1214/EJP.v14-625.full" target="_top">Representation
- of continuous linear forms on the set of  ladlag processes  and the 
-pricing of American claims under proportional costs</a> (2008), with B. Bouchard, <em>Electronic Journal of Probability, </em>14, 612-632 .
-<!--(<a href="http://dl.dropbox.com/u/1822955/EJP-2009-1929.pdf">preprint</a>)--> </p>
-
-<p>Discrete-time approximation for continuously and discretely reflected BSDEs (2008), with B. Bouchard, <em>Stochastic Processes and their Applications, </em>118(12),  2269-2293.<!--(<a href="http://dl.dropbox.com/u/1822955/BC06.pdf">preprint</a>)--></p>
-
-<p>Wind in Ireland: seasonality or long memory (2006), with J.C. Bouette, D. Sibai, R. Terron and A Charpentier, <i>Stochastic Environmental Research &amp; Risk Assessment</i>, vol 20.3, pp 141-151.</p>
-<!--
-<li>Other:</li>
-<p>HDR thesis (2014) <a href="http://dl.dropbox.com/u/1822955/hdr_chassagneux_2014.pdf" target="_top"> Quelques contributions à la finance mathématique et à l'analyse théorique et numérique des EDSR</a>, Université d'Evry - Val d'Essonne.</p>
-<p>PhD thesis (2008)  <a indepth="true" href="http://www.lpma-paris.fr/pageperso/chassagneux/phdthesis_chassagneux_2008.html" target="_top">Processus
- réfléchis en finance et probabilité numérique: Régularités et 
-approximation d'EDSR réfléchies et Options américaines en présence de 
-coûts de transaction</a>, Université Paris Diderot - Paris 7.</p>
--->
-</ul>
-
-<br>
-
-<h2> 
-Events &amp; Seminars
-</h2>
-<ul>
-<li> <a href="http://www.bachelier-paris.fr/">Bachelier Seminar</a> and <a href="http://www.bachelier-paris.fr/cours/">Bachelier Courses</a>.
-</li></ul>
-
-
-
-<em>Past events:</em>
-<br>
-<ul style=" list-style: outside none none; background: white none repeat scroll 0% 0%; padding: 0px; margin: 0px 5px;">
-   <li>
-      <a href="https://www.imperial.ac.uk/events/163306/7th-edition-of-the-london-paris-bachelier-workshop/">London-Paris Bachelier workshop</a>, 18 and 19 September 2023, Imperial College London.
-      </li>  
-   <li>
-      <a href="https://mcm2023.sciencesconf.org/">Monte Carlo Methods and Applications</a>, 26-30 June 2023, Sorbonne Université.
-      </li>  
-<li>
-<a href="https://mfgdayparis2018.sciencesconf.org/">Workshop ANR project Mean Field Games</a>, 17 and 18 December 2018, Université Paris Diderot.
-</li>
-<li>
-<a href="https://nonlinearrisk.sciencesconf.org/">Workshop on Risk Management </a>, 9 October 2018, AXA.
-</li>
-<li> <a href="http://smai.emath.fr/cemracs/cemracs17/">CEMRACS 2017</a>. Numerical methods for stochastic models: control, uncertainty quantification, mean-field.
-July 17 - August 25 2017, CIRM, Marseille.
-</li>
-<!-- 
-<li> <a href="http://cqf.nus.edu.sg/events.aspx?e=ws2017_2nd_NUS-USPC">2nd USPC-NUS Workshop</a> on
-New Challenges in Financial Risk Control, April 11-12 2017, at National University of Singapore.
-</li>
-<li>  <a href="http://www.lpma-paris.fr/pageperso/chassagneux/2016/workshopuspcnus.html">USPC-NUS Workshop</a> on models and numerical methods for
- financial risk management, on October 6 - October 7 2016 at Université Paris Diderot.</li><li> <a indepth="true" href="http://www.lpma-paris.fr/pageperso/chassagneux/2015/workshop.htm">Workshop on 'Probabilistic numerical methods for non-linear PDE'</a> at Imperial College London on the 29th, 30th of June and 1st of July 2015.
-</li>
--->
-</ul>
-
-<br>  
-
-  </div><!-- content -->
-  
-  <div id="sidebar">
-   <h3>Links</h3>
-   
-   <ul>
-      <li><a indepth="true" href="https://anr.fr/Project-ANR-21-CE40-0001">ANR Reliscop</a></li>
-<!--  <li><a indepth="true" href="http://anr-mfg.math.cnrs.fr/">ANR MFG</a></li>
-    <li><a indepth="true" href="http://www.lpma-paris.fr/pageperso/chassagneux/anr/anrliquirisk.htm">ANR Liquirisk</a></li> -->
-
-   <!-- <li>
-     <a indepth="true" href="default_003.html">Stochastic Analysis group</a>
-     </li>-->
-    </ul>
-  </div> <!-- sidebar -->
-
-
-  <div id="footer"></div>
- </div><!--page-->
-
-
-
-
-
-</body></html>
+<body id="top">
+  <header>
+    <h1><a href="https://crest.science/user/jean-fran%C3%A7ois-chassagneux/">Jean-François Chassagneux</a></h1>
+    <p>
+      <strong>Professor of Applied Mathematics</strong>
+      <a href="https://www.ensae.fr/">ENSAE</a> · <a href="https://crest.science/">CREST</a> · <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a>
+    </p>
+    <nav aria-label="Main">
+      <a href="#resint">Research</a>
+      <a href="#pub">Publications</a>
+      <a href="#events">Events</a>
+      <a href="https://www.ensae.fr/faculty/574-jean-francois-chassagneux">Teaching ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="resint">
+      <h2>Research Interests</h2>
+      <p><strong>Applied probability, financial mathematics and numerical analysis.</strong></p>
+      <p>Probabilistic numerical methods for nonlinear PDEs, stochastic analysis, backward stochastic differential equations (BSDEs), large population stochastic control, nonlinear pricing methods and markets with imperfections.</p>
+    </section>
+
+    <section id="pub">
+      <h2>Publications</h2>
+      <p><a href="#books">Books</a> · <a href="#preprints">Preprints</a> · <a href="#accepted">Accepted papers</a></p>
+      <h3 id="books">Books</h3>
+      <ul class="works">
+        <li>
+          <time datetime="2016">2016</time>
+          <div>
+            <span class="title"><a href="http://www.springer.com/-/5/AVY8atkZeTu33jDFdbY7">Fundamentals and Advanced Techniques in Derivatives Hedging</a></span>
+            with B. Bouchard, Springer, Universitext. (<a href="http://www.economica.fr/livre-valorisation-des-produits-derives,fr,4,9782717866742.cfm">first French edition</a>: Economica, 2014)
+          </div>
+        </li>
+        <li>
+          <time datetime="2017">2017</time>
+          <div>
+            <span class="title"><a href="http://www.springer.com/gb/book/9783319631141">A Forward-Backward SDEs Approach to Pricing in Carbon Markets</a></span>
+            with H. Chotai and M. Muuls, SpringerBriefs in Mathematics of Planet Earth.
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://bookstore.ams.org/view?ProductCode=MEMO/280/1379">A probabilistic approach to classical solutions of the master equation for large population equilibria</a></span>
+            with D. Crisan and F. Delarue, Memoirs of the AMS. (<a href="https://arxiv.org/abs/1411.3009">preprint</a>)
+          </div>
+        </li>
+      </ul>
+
+      <div id="art">
+        <h3 id="preprints">Preprints</h3>
+      </div>
+      <ul class="works">
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration</span>
+            with S. Crépey, G. Loeper and J. Ruelland <a href="https://arxiv.org/abs/2611.17902">arXiv:2611.17902</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations</span>
+            with S. Crépey, G. Loeper and J. Ruelland <a href="https://arxiv.org/abs/2610.35476">arXiv:2610.35476</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">A posteriori error bounds for the Uncertain Volatility Model</span>
+            with L. Abbas-Turki, J.-P. Lemor, G. Loeper and S. Sananes <a href="https://arxiv.org/abs/2610.06495">arXiv:2610.06495</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">Neural feedback approximation for stochastic control with degenerate diffusions: error estimates and numerical analysis</span>
+            with O. Bokanowski, M. Scaratti and X. Warin <a href="https://arxiv.org/abs/2607.10254">arXiv:2607.10254</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">Numerical Approximation for Path-Dependent McKean-Vlasov Control with Non-Asymptotic Error Estimates</span>
+            with O. Bokanowski, X. Li and C. Reisinger <a href="https://arxiv.org/abs/2606.27181">arXiv:2606.27181</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title">Stochastic Policy Gradient Methods in the Uncertain Volatility Model</span>
+            with L. Abbas-Turki, J.-P. Lemor, G. Loeper and S. Sananes <a href="https://arxiv.org/abs/2605.06670">arXiv:2605.06670</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <span class="title">Martingales On A Euclidean Manifold With A Boundary And Reflected BSDES In Non-Convex Domains</span>
+            with M. Arnaudon, S. Nadtochiy and A. Richou <a href="https://arxiv.org/abs/2512.13200">arXiv:2512.13200</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <span class="title">A note on the W2-convergence rate of the empirical measure of an ergodic Rd-valued diffusion</span>
+            with G. Pagès <a href="https://arxiv.org/abs/2502.07704">arXiv:2502.07704</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <div>
+            <span class="title">Computing the invariant distribution of McKean-Vlasov SDEs by ergodic simulation</span>
+            with G. Pagès <a href="https://arxiv.org/abs/2406.13370">arXiv:2406.13370</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <span class="title">An optimal transport approach for the multiple quantile hedging problem</span>
+            with C. Bénézet and M. Yang, <a href="https://arxiv.org/abs/2308.01121">arXiv:2308.01121</a>.
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title">Deep Runge-Kutta schemes for BSDEs</span>
+            with J. Chen and N. Frikha, <a href="https://arxiv.org/abs/2212.14372">arXiv:2212.14372</a>.
+          </div>
+        </li>
+      </ul>
+
+      <h3 id="accepted">Accepted papers</h3>
+      <ul class="works">
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <span class="title"><a href="https://onlinelibrary.wiley.com/doi/10.1111/mafi.70053">Impact Investing With Shareholder Engagement</a></span>
+            with R. Dumitrescu and O. D. Zerbib, <i>Mathematical Finance</i>, 36(4), 700-715. (<a href="https://ssrn.com/abstract=5237349">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <span class="title"><a href="https://www.esaim-m2an.org/articles/m2an/abs/2025/03/m2an230068/m2an230068.html">Convergence of particles and tree based scheme for singular FBSDEs</a></span>
+            with M. Yang, <i>ESAIM: Mathematical Modelling and Numerical Analysis</i>, 59(3). (<a href="https://arxiv.org/abs/2212.11917">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <span class="title"><a href="https://epubs.siam.org/doi/abs/10.1137/24M1655718">Propagation of carbon tax in credit portfolio through macroeconomic factors</a></span>
+            with G. Bouveret, S. Ibbou, A. Jacquier and L. Sopgoui, <i>SIFIN</i>, 16(2). (<a href="https://arxiv.org/abs/2307.12695">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://www.sciencedirect.com/science/article/pii/S0021999122005216">Numerical approximation of singular Forward-Backward SDEs</a></span>
+            with M. Yang, <i>Journal of Computational Physics</i>, 468. (<a href="https://arxiv.org/abs/2106.15496">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://academic.oup.com/imajna/advance-article-abstract/doi/10.1093/imanum/drac066/6795270?redirectedFrom=fulltext">A learning scheme by sparse grids and Picard approximations for semilinear parabolic PDEs</a></span>
+            with J. Chen, N. Frikha and C. Zhou, <i>IMA Journal of Numerical Analysis</i>. (<a href="https://arxiv.org/abs/2102.12051">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://link.springer.com/article/10.1007/s00440-022-01125-0">Reflected BSDEs in non-convex domains</a></span>
+            with S. Nadtochiy and A. Richou, <i>Probability Theory and Related Fields</i>, 183, pages 1237–1284. (<a href="https://arxiv.org/abs/2102.06579">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://pubsonline.informs.org/doi/10.1287/moor.2022.1269">Modelling multi-period carbon markets using singular forward backward SDEs</a></span>
+            with H. Chotai and D. Crisan, <i>Mathematics of Operations Research</i> (<a href="https://arxiv.org/abs/2008.09044">preprint</a>).
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://projecteuclid.org/journals/annals-of-applied-probability/volume-32/issue-3/Weak-quantitative-propagation-of-chaos-via-differential-calculus-on-the/10.1214/21-AAP1725.full">Weak quantitative propagation of chaos via differential calculus on the space of measures</a></span>
+            with L. Szpruch and A. Tse, <i>Annals of Applied Probability</i>, 32(3), 1929-1969. (<a href="https://arxiv.org/abs/1901.02556">preprint</a>).
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <span class="title"><a href="https://www.sciencedirect.com/science/article/pii/S0304414921001794">Switching problems with controlled randomisation and associated obliquely reflected BSDEs</a></span>
+            with C. Bénézet and A. Richou, <i>Stochastic Processes and their Applications</i>, 144, 23-71. (<a href="https://arxiv.org/abs/2001.11308">preprint</a>).
+          </div>
+        </li>
+        <li>
+          <time datetime="2021">2021</time>
+          <div>
+            <span class="title"><a href="https://epubs.siam.org/doi/abs/10.1137/19M1267477">A numerical scheme for the quantile hedging problem</a></span>
+            with C. Bénézet and C. Reisinger, <i>SIAM Journal on Financial Mathematics</i> 12(1), 110-157. (<a href="https://arxiv.org/abs/1902.11228">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2020">2020</time>
+          <div>
+            <span class="title"><a href="https://projecteuclid.org/journals/annales-de-linstitut-henri-poincare-probabilites-et-statistiques/volume-56/issue-4/Obliquely-reflected-backward-stochastic-differential-equations/10.1214/20-AIHP1061.short">Obliquely Reflected BSDEs</a></span>
+            with A. Richou, <i>Annales de l'Institut Henri Poincaré, Probabilités et Statistiques</i>, 56(4), 2868-2896. (<a href="https://arxiv.org/abs/1710.08989">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2020">2020</time>
+          <div>
+            <span class="title"><a href="https://www.ams.org/journals/mcom/0000-000-00/S0025-5718-2020-03522-4/">Cubature methods to solve BSDEs: Error expansion and complexity control</a></span>
+            with C. Garcia Trillos, <i>Mathematics of Computation</i>. (<a href="https://arxiv.org/abs/1702.00999">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div>
+            <span class="title"><a href="https://www.sciencedirect.com/science/article/pii/S0304414918307154">Rate of convergence for the discrete-time approximation of reflected BSDEs arising in switching problems</a></span>
+            with A. Richou, <i>Stochastic Processes and their Applications</i>, 119(11), 4597-4637. (<a href="https://arxiv.org/abs/1602.00015">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div>
+            <span class="title"><a href="https://projecteuclid.org/euclid.aoap/1550566839">Numerical Method for FBSDEs of McKean-Vlasov Type</a></span>
+            with D. Crisan and F. Delarue, <i>Annals of Applied Probability</i>, 29(3), 1640-1684. (<a href="https://arxiv.org/abs/1703.02007">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div>
+            <span class="title"><a href="https://www.esaim-proc.org/articles/proc/abs/2019/01/proc196510/proc196510.html">A sparse grid approach to balance sheet risk measurement</a></span>
+            with C. Bénézet, J. Bonnefoy, S. Deng, C. Garcia Trillos and L. Lenôtre, in <i>ESAIM: ProcS</i> 65, 236-265. (<a href="https://arxiv.org/abs/1811.08706">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div>
+            <span class="title">Numerical Probabilistic Approach to MFG</span>
+            with A. Angiuli, C. Graves, H. Li, F. Delarue and R. Carmona, in <i>ESAIM: ProcS</i>, 65, 84-113. (<a href="https://arxiv.org/abs/1805.02406">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2018">2018</time>
+          <div>
+            <span class="title"><a href="http://link.springer.com/article/10.1007/s00245-017-9413-5">A comparison principle for PDEs arising in approximate hedging problems: application to Bermudan options</a></span>
+            with G. Bouveret, in <i>AMO</i>, 78, 469-491. (<a href="https://arxiv.org/abs/1512.09189">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2016">2016</time>
+          <div>
+            <span class="title"><a href="http://epubs.siam.org/doi/abs/10.1137/15M1017788">An explicit Euler scheme with strong rate of convergence for non-Lipschitz SDEs</a></span>
+            with A. Jacquier and I. Mihaylov, <i>SIAM J. Finan. Math.</i>, 7(1), 993-1021. (<a href="https://arxiv.org/abs/1405.3561">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2016">2016</time>
+          <div>
+            <span class="title"><a href="http://epubs.siam.org/doi/10.1137/15M1029461">A backward dual representation for the quantile hedging of Bermudan options</a></span>
+            with B. Bouchard and G. Bouveret, <i>SIAM J. Finan. Math.</i>, 7(1), 215-235. (<a href="https://arxiv.org/abs/1409.8219">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2016">2016</time>
+          <div>
+            <span class="title"><a href="http://arxiv.org/abs/1307.5741">Numerical simulation of quadratic BSDEs</a></span>
+            with A. Richou, <i>Ann. Appl. Probab.</i>, 26(1), 262-304. (<a href="https://arxiv.org/abs/1307.5741">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2015">2015</time>
+          <div>
+            <span class="title"><a href="http://epubs.siam.org/doi/10.1137/140977047">Numerical stability analysis of the Euler scheme for BSDEs</a></span>
+            with A. Richou, <i>SIAM J. Numer. Anal.</i>, 53(2), 1172–1193. (<a href="https://arxiv.org/abs/1407.0887">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2015">2015</time>
+          <div>
+            <span class="title"><a href="http://link.springer.com/article/10.1007/s00780-015-0260-4">When terminal facelift enforces Delta constraints</a></span>
+            with R. Elie and I. Kharroubi, <i>Finance and Stochastics</i>, 19(2), 329-362. (<a href="https://arxiv.org/abs/1307.6020">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2014">2014</time>
+          <div>
+            <span class="title"><a href="http://epubs.siam.org/doi/abs/10.1137/120902951">Linear multi-step schemes for BSDEs</a></span>
+            <i>SIAM J. Numer. Anal.</i>, 52(6), 2815–2836. (<a href="https://dl.dropboxusercontent.com/u/1822955/c14sinum.pdf">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2014">2014</time>
+          <div>
+            <span class="title"><a href="https://arxiv.org/abs/1403.5394">Runge-Kutta schemes for BSDEs</a></span>
+            with D. Crisan, <i>Ann. Appl. Probab.</i>, 24(2), 679-720. (<a href="https://arxiv.org/abs/1403.5394">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2014">2014</time>
+          <div>
+            <span class="title"><a href="http://www.lpma-paris.fr/pageperso/chassagneux/cc10.html">Doubly reflected BSDEs with call protection and their approximation</a></span>
+            with S. Crépey, <i>ESAIM: Probability and Statistics</i>, 18, 613-641. (<a href="https://dl.dropboxusercontent.com/u/1822955/cc10.pdf">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2012">2012</time>
+          <div>
+            <span class="title"><a href="http://arxiv.org/abs/1210.1407">Discrete-time approximation of multidimensional BSDEs with oblique reflections</a></span>
+            with R. Elie and I. Kharroubi, <em>Annals of Applied Probability</em>, 22(3), 971-1007. (<a href="https://arxiv.org/abs/1210.1407">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2011">2011</time>
+          <div>
+            <span class="title"><a href="http://ecp.ejpecp.org/article/view/1614">A note on existence and uniqueness for solutions of multidimensional reflected BSDEs</a></span>
+            with R. Elie and I. Kharroubi, <em>Electronic Communications in Probability</em>, 16, 120-128. (<a href="http://ecp.ejpecp.org/article/view/1614">preprint</a>)
+          </div>
+        </li>
+        <li>
+          <time datetime="2009">2009</time>
+          <div>
+            <span class="title">A discrete-time approximation for doubly reflected BSDE</span>
+            <i>Advances in Applied Probability,</i> 41(1), 101-130.
+          </div>
+        </li>
+        <li>
+          <time datetime="2008">2008</time>
+          <div>
+            <span class="title"><a href="https://projecteuclid.org/journals/electronic-journal-of-probability/volume-14/issue-none/Representation-of-continuous-linear-forms-on-the-set-of-ladlag/10.1214/EJP.v14-625.full">Representation of continuous linear forms on the set of ladlag processes and the pricing of American claims under proportional costs</a></span>
+            with B. Bouchard, <em>Electronic Journal of Probability,</em> 14, 612-632.
+          </div>
+        </li>
+        <li>
+          <time datetime="2008">2008</time>
+          <div>
+            <span class="title">Discrete-time approximation for continuously and discretely reflected BSDEs</span>
+            with B. Bouchard, <em>Stochastic Processes and their Applications,</em> 118(12), 2269-2293.
+          </div>
+        </li>
+        <li>
+          <time datetime="2006">2006</time>
+          <div>
+            <span class="title">Wind in Ireland: seasonality or long memory</span>
+            with J.C. Bouette, D. Sibai, R. Terron and A Charpentier, <i>Stochastic Environmental Research &amp; Risk Assessment</i>, vol 20.3, pp 141-151.
+          </div>
+        </li>
+      </ul>
+
+    </section>
+
+    <section id="events">
+      <h2>Events &amp; Seminars</h2>
+      <p><a href="http://www.bachelier-paris.fr/">Bachelier Seminar</a> · <a href="http://www.bachelier-paris.fr/cours/">Bachelier Courses</a></p>
+      <h3>Past events</h3>
+      <ul>
+        <li><a href="https://www.imperial.ac.uk/events/163306/7th-edition-of-the-london-paris-bachelier-workshop/">London-Paris Bachelier workshop</a>, 18 and 19 September 2023, Imperial College London.</li>
+        <li><a href="https://mcm2023.sciencesconf.org/">Monte Carlo Methods and Applications</a>, 26-30 June 2023, Sorbonne Université.</li>
+        <li><a href="https://mfgdayparis2018.sciencesconf.org/">Workshop ANR project Mean Field Games</a>, 17 and 18 December 2018, Université Paris Diderot.</li>
+        <li><a href="https://nonlinearrisk.sciencesconf.org/">Workshop on Risk Management</a>, 9 October 2018, AXA.</li>
+        <li><a href="http://smai.emath.fr/cemracs/cemracs17/">CEMRACS 2017</a>. Numerical methods for stochastic models: control, uncertainty quantification, mean-field. July 17 - August 25 2017, CIRM, Marseille.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://anr.fr/Project-ANR-21-CE40-0001">ANR Reliscop ↗</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
